@@ -168,7 +168,8 @@
   @media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } *{ transition:none !important; } }
 
   /* ---------- MENU ---------- */
-  nav.links{ align-items:center; }
+  nav.links{ align-items:center; white-space:nowrap; gap:18px; }
+  .sub{ white-space:normal; }
   .has-sub{ position:relative; }
   .sub-btn, .burger{ font:inherit; letter-spacing:inherit; background:none; border:0; cursor:pointer; color: var(--navy); }
   .sub-btn{ display:inline-flex; align-items:center; gap:7px; padding:0 0 4px; }
@@ -191,7 +192,7 @@
   .burger[aria-expanded="true"] i:first-child{ transform: translateY(3.75px) rotate(45deg); }
   .burger[aria-expanded="true"] i:last-child{ transform: translateY(-3.75px) rotate(-45deg); }
   .sub-btn:focus-visible, .burger:focus-visible, nav.links a:focus-visible{ outline:2px solid var(--gold-light); outline-offset:3px; }
-  @media (max-width: 1100px){
+  @media (max-width: 1180px){
     .burger{ display:flex; }
     .nav-cta{ margin-left:auto; margin-right:14px; }
     nav.links{ display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; align-items:stretch; gap:0; padding:10px 0 20px; background: var(--paper-bright); border-top:1px solid var(--line); border-bottom:2px solid var(--gold); max-height:calc(100vh - 80px); overflow-y:auto; font-size:1rem; }
@@ -218,7 +219,7 @@
     <nav class="links" id="menuPrincipal" aria-label="Navigation principale">
       <a href="index.html">Accueil</a>
       <a href="index.html#transmission">Transmission</a>
-      <a href="index.html#reprise">Reprise</a>
+      <div class="has-sub"><button class="sub-btn" type="button" aria-expanded="false" aria-controls="menu-reprise">Acquisition - cession</button><div class="sub" id="menu-reprise"><a href="index.html#reprise"><b>Reprendre une entreprise</b><small>Montage, audit, garanties : sécuriser votre reprise.</small></a><a href="index.html#transmission"><b>Céder son entreprise</b><small>Préparer la vente, la fiscalité et la négociation.</small></a><a href="reprise-hotel-camping-insolite.html"><b>Hôtels, campings et insolite</b><small>Reprendre un établissement touristique avec un avocat expérimenté.</small></a></div></div>
       <div class="has-sub"><button class="sub-btn" type="button" aria-expanded="false" aria-controls="menu-startup">Startup</button><div class="sub" id="menu-startup"><a href="avocat-startup.html"><b>Accompagnement des startups</b><small>Contrats, données et capital : ce qu’il faut régler en premier.</small></a><a href="rgpd-startup.html" aria-current="page"><b>RGPD des startups</b><small>Registre, DPA, confidentialité : les documents attendus par vos clients.</small></a><a href="cession-droits-logiciel.html"><b>Cession de droits sur un logiciel</b><small>À qui appartient votre code, et comment sécuriser sa propriété.</small></a><a href="contrat-partenariat-startup.html"><b>Premier partenariat commercial</b><small>Pilote, exclusivité, responsabilité : les clauses à négocier.</small></a></div></div>
       <a href="index.html#procedures">Difficultés</a>
       <div class="has-sub"><button class="sub-btn" type="button" aria-expanded="false" aria-controls="menu-cabinet">Cabinet</button><div class="sub" id="menu-cabinet"><a href="index.html#a-propos"><b>Maître Gilles Sion</b><small>L’avocat fondateur du cabinet.</small></a><a href="index.html#cabinet"><b>Le cabinet</b><small>Notre implantation à Cucq.</small></a><a href="avocat-le-touquet.html"><b>Le Touquet et Côte d’Opale</b><small>Nos interventions auprès des entreprises du littoral.</small></a></div></div>
